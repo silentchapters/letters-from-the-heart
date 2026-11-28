@@ -63,3 +63,11 @@ footer {
         font-size: 16px;
     }
 }
+.closing-line {
+    margin-top: 35px;
+    text-align: center;
+    color: #e4c58f;
+    font-size: 17px;
+    font-style: italic;
+    line-height: 1.8;
+}
